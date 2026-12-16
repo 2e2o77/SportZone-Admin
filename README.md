@@ -14,7 +14,7 @@ npm run dev
 ### 1. Create Admin Account in Firebase
 - Go to Firebase Console → Authentication → Users
 - Click "Add user"
-- Email: `admin@sportzone.com`
+- Email: `demo@sportzone.com` (already created)
 - Password: `admin123`
 
 ### 2. Firestore Rules
