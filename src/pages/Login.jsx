@@ -41,7 +41,7 @@ export default function Login() {
 
           <div className="form-group">
             <label>Email Address</label>
-            <input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="admin@sportzone.com" required />
+            <input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="demo@sportzone.com" required />
           </div>
 
           <div className="form-group" style={{ marginBottom:20 }}>
@@ -66,9 +66,9 @@ export default function Login() {
           borderRadius:10, border:'1px solid #2e2e2e', textAlign:'center'
         }}>
           <p style={{ color:'#555', fontSize:12, marginBottom:6, fontWeight:700 }}>DEMO ACCOUNT</p>
-          <p style={{ color:'#888', fontSize:13 }}>📧 admin@sportzone.com</p>
+          <p style={{ color:'#888', fontSize:13 }}>📧 demo@sportzone.com</p>
           <p style={{ color:'#888', fontSize:13, marginTop:3 }}>🔑 admin123</p>
-          <p style={{ color:'#444', fontSize:11, marginTop:8 }}>Create this account in Firebase Authentication first</p>
+          <p style={{ color:'#444', fontSize:11, marginTop:8 }}>Demo account — ready to use</p>
         </div>
       </div>
     </div>
